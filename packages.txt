@@ -1,0 +1,9 @@
+wget
+curl
+unzip
+libnss3
+libatk1.0-0
+libatk-bridge2.0-0
+libdrm2
+libxkbcommon0
+libgbm1
